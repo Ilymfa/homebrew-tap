@@ -1,6 +1,6 @@
 cask "slipout" do
-  version "1.0.0"
-  sha256 "03d1a686bb978052dd9f8574569d5eb60db2b3e868404d01085c54c62f0d1b8e"
+  version "1.1.0"
+  sha256 "c8f9a6595308b8aadcf355cf4831083816a47808d5cac40827375e52908c3c63"
 
   url "https://downloads.slipout.app/Slipout-#{version}.dmg"
   name "Slipout"
